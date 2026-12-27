@@ -74,7 +74,7 @@ Und natürlich Übersetzung!
 
 > **ISO 9241-210**
 >
-> "Ausmaß, in dem ein System, ein Produkt oder eine Dienstleistung durch bestimmte Benut- zer in einem bestimmten Nutzungskontext genutzt werden kann, um festgelegte Ziele **effektiv**, **effizient** und **zufriedenstellend** zu erreichen."
+> "Ausmaß, in dem ein System, ein Produkt oder eine Dienstleistung durch bestimmte Benutzer in einem bestimmten Nutzungskontext genutzt werden kann, um festgelegte Ziele **effektiv**, **effizient** und **zufriedenstellend** zu erreichen."
 
 ## Usability
 
@@ -186,7 +186,7 @@ Affordances & Constraints betreffen auch für physische Produkte (siehe [Video](
 - Mit Maß: Nutzer nicht überfordern
 - Beispiele
   - Drücken von Button wird durch Farbwechsel und Animation bestätigt
-  - Rot umrandete Felder zeigen Fehlerhafte Eingaben an
+  - Rot umrandete Felder zeigen fehlerhafte Eingaben an
   - Fortschrittsanzeige (bei Aktionen länger als ~5s)
 
 ## Entwurfsprinzip: Strukturierung der Benutzerschnittstelle

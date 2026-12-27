@@ -1,6 +1,6 @@
 ---
 title: "Webengineering I - HTML & CSS"
-subtitle: "How to Center a <div/> online (fast)"
+subtitle: "How to Center a \\<div/\\> online (fast)"
 topic: "Webengineering_1_1_4"
 author: "Silas Schnurr"
 theme: "metropolis"
@@ -204,7 +204,7 @@ section-titles: true
 
 - Tabelle (`<table>`) besteht aus "Unter-Elementen"
   - `<tr>`: Zeile (tr = table row)
-  - `<td>`: Zelle (tr = table data)
+  - `<td>`: Zelle (td = table data)
   - `<th>`: Kopfzeile (th = table header)
 
 ## Elemente: Tabellen
@@ -414,7 +414,7 @@ Browser->Server : GET ...?param=value&param2=value2
 
 ## Versenden eines Formulars
 
-- Durch Submit-Action (meist Button) wird neuer HTTP-Requeset ausgelöst
+- Durch Submit-Action (meist Button) wird neuer HTTP-Request ausgelöst
   - HTTP-Request enthält Formulardaten
   - Formular wird an URL gesendet, die im `action`-Attribut des `form`-Elements angegeben ist
 - Meist wird `POST` verwendet
@@ -504,13 +504,13 @@ Noch weitere, siehe [MDN/input#input_types](https://developer.mozilla.org/en-US/
 </form>
 ```
 
-## Einagabefelder - Auswahlliste
+## Eingabefelder - Auswahlliste
 
 ![](./media/HTML_input_select.png)
 
 `value`-Attribut der gewählten Option wird als Wert für das Feld mit dem `name`-Attribut des `select`-Elements übertragen
 
-## Eingafelder - Datei-Upload
+## Eingabefelder - Datei-Upload
 
 ```html
 <form method="post" action="" enctype="multipart/form-data">
@@ -715,7 +715,7 @@ siehe auch [selfhtml.org](https://wiki.selfhtml.org/wiki/CSS/Tutorials/Selektore
   - `:first-child` \rightarrow{} Element ist das erste Kind seines Elternelements
   - `:last-child` \rightarrow{} Element ist das letzte Kind seines Elternelements
   - `:nth-child(n)` \rightarrow{} Element ist das `n`-te Kind seines Elternelements
-    - `n` kann auch als Formel angegeben werden: `2n+1` \rightarrow{} Alle ungeraden Kindelement
+    - `n` kann auch als Formel angegeben werden: `2n+1` \rightarrow{} Alle ungeraden Kindelemente
   - Analog für den Typ des Elements: `:first-of-type`, `:last-of-type`, `:nth-of-type(n)`
 
 ## Maßeinheiten
@@ -806,7 +806,7 @@ siehe auch [selfhtml.org](https://wiki.selfhtml.org/wiki/CSS/Tutorials/Selektore
 
 ![Flexbox Grundlagen](https://css-tricks.com/wp-content/uploads/2018/11/00-basic-terminology.svg)
 
-## Positionierung - Flexbox Containr
+## Positionierung - Flexbox Container
 
 - Wird die CSS-Eigenschaft `display` auf `flex` gesetzt, wird das Element zum **Flex-Container** und alle Kind-Elemente zu **Flex-Items**
 - Flex-Container selbst verhält sich gegenüber anderen Elementen wie ein Block-Element

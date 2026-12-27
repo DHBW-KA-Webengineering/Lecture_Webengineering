@@ -1,5 +1,5 @@
 ---
-title: "Webengineering 1 - JavaScript"
+title: "Webengineering I - JavaScript & TypeScript"
 subtitle: "Warum Informatikerinnen starke Typen lieben"
 topic: "Webengineering_1_1_5"
 author: "Silas Schnurr"
@@ -34,7 +34,7 @@ section-titles: true
 - Caching von Daten im Browser
 - Ausführen von Berechnungen im Browser
 
-## Anwendungsfälle Severseitig
+## Anwendungsfälle Serverseitig
 
 - Dynamisches Erzeugen von HTML-Dokumenten
 - Ausgabe von Daten in sonstigen Formaten (JSON, XML, ...) \rightarrow{} REST-APIs
@@ -98,7 +98,7 @@ let a = 4; // SyntaxError: redeclaration of let a
   - `null` (nicht vorhanden)
   - `object` (Objekt)
   - `symbol` (Symbol)
-  - `bigint` (Ganzzahl beliebiger größe, Größer als `number`)
+  - `bigint` (Ganzzahl beliebiger Größe, größer als `number`)
 
 ## Grundlegende Syntax - Datentypen
 
@@ -125,7 +125,7 @@ console.log(a / b); // 0.5
     - Ansonsten wird bei unterschiedlichen Typen immer in `number` konvertiert
 - Logische Operatoren: `&&`, `||`, `!`
 
-## Grundlegende Synax - Strings (1)
+## Grundlegende Syntax - Strings (1)
 
 - Deklaration mit `'` oder `"`
 - Konkatenation (Zusammenfügen) mit `+`
@@ -688,7 +688,7 @@ h1.textContent = "Neuer Text";
 - _ACHTUNG_: neues HTML wird interpretiert (betrifft auch eingefügte scripte)!
 
 ```javascript
-const article = document.getElementByTagName("article")[0];
+const article = document.getElementsByTagName("article")[0];
 article.innerHTML = "<h1>Neuer Titel</h1>";
 ```
 
@@ -701,7 +701,7 @@ article.innerHTML = "<h1>Neuer Titel</h1>";
 ```javascript
 const element = document.createElement("h1");
 element.textContent = "Neuer Titel";
-article = document.getElementByTagName("article")[0];
+article = document.getElementsByTagName("article")[0];
 article.insertBefore(element, article.childNodes[0]);
 ```
 
@@ -713,7 +713,7 @@ article.insertBefore(element, article.childNodes[0]);
 - Zugriff auf CSS-Eigenschaften über `element.style`
 
 ```javascript
-const article = document.getElementByTagName("article")[0];
+const article = document.getElementsByTagName("article")[0];
 article.setAttribute("id", "art-1"); // == article.id = "art-1"
 ```
 
@@ -774,11 +774,12 @@ function handler(event) {
 ## `fetch` Beispiel: Abruf von Daten
 
 ```javascript
-const websiteResponse = await fetch("https://lukaspanni.de/")
+const websiteResponse = await fetch("https://lukaspanni.de/");
 console.log(await websiteResponse.text()); // -> HTML-Code
 
-const apiResponse = await fetch("https://api.github.com
-				/users/lukaspanni")
+const apiResponse = await fetch(
+  "https://api.github.com/users/lukaspanni",
+);
 const data = await apiResponse.json(); // -> Objekt
 console.log(data.location); // -> "Karlsruhe, Germany"
 ```
@@ -913,211 +914,6 @@ Web Components sind:
 - Eine technische Modularisierungsmöglichkeit
 - Keine vollständige Architektur
 - Häufig Baustein in Microfrontend-Architekturen (dazu später mehr)
-
-# JavaScript Frameworks
-
-## Zielsetzung
-
-- Steigerung der Effizienz und Produktivität
-- Klare Anwendungsstruktur und Best Practices
-- Wiederverwendbarkeit und Wartbarkeit, vermeidung von Redundanzen
-- Leistungsoptimierung
-- Skalierbarkeit
-
-## Angular, React und Vue - Gemeinsamkeiten
-
-- Komponentenbasierte Architektur: Sie alle nutzen Komponenten als Bausteine für die Benutzeroberfläche
-- Reaktivität: Jedes Framework bietet Mechanismen zur automatischen Aktualisierung der Benutzeroberfläche bei Datenänderungen
-- Virtual DOM oder ähnliche Optimierungen: alle Frameworks verwenden eine Form des Virtual DOM oder ähnliche Techniken zur Leistungsoptimierung
-
-## Angular - Allgemein
-
-- Entwickelt von Google
-- Umfassendes Framework mit einer steilen Lernkurve, aber großer Leistungsfähigkeit für komplexe Anwendungen
-- TypeScript als Hauptsprache
-- Architektur: Folgt dem MVC-Muster (Model-View-Controller)
-- Dependency Injection: Ein mächtiges Feature für die Verwaltung von Abhängigkeiten
-- Angular Signals: Reaktivität durch primitive Werte, die sich im Laufe der Zeit ändern können und automatisch die Benutzeroberfläche aktualisieren
-
-Angular ist ideal für große, komplexe Anwendungen
-
-## Angular - Reaktivität mit signals
-
-```typescript
-import { Component, signal } from "@angular/core";
-
-@Component({
-  selector: "app-counter",
-  template: ` <p>Count: {{ count() }}</p>
-    <button (click)="increment()">Increment</button>`,
-})
-export class CounterComponent {
-  count = signal(0);
-
-  increment() {
-    this.count.update((value) => value + 1);
-  }
-}
-```
-
-## Angular - Komponenten
-
-```typescript
-import { Component, signal } from "@angular/core";
-import { CustomComponent } from "./custom";
-@Component({
-  selector: "app-counter",
-  template: ` <p>Count: {{ count() }}</p>
-    <button (click)="increment()">Increment</button>
-    <app-custom-component></app-custom-component>`,
-})
-export class CounterComponent {
-  count = signal(0);
-  increment() {
-    this.count.update((value) => value + 1);
-  }
-}
-```
-
-## Angular - Dependency Injection: data.service.ts
-
-```typescript
-import { Injectable } from "@angular/core";
-
-@Injectable({
-  providedIn: "root",
-})
-export class DataService {
-  getData() {
-    return "Hallo vom DataService!";
-  }
-}
-```
-
-## Angular - Dependency Injection: hello.component.ts
-
-```typescript
-import { Component } from "@angular/core";
-import { DataService } from "./data.service";
-
-@Component({
-  selector: "app-hello",
-  template: `<h1>Hallo!</h1>`,
-})
-export class HelloComponent {
-  constructor(private service: DataService) {
-    console.log(this.service.getData());
-  }
-}
-```
-
-## React - Allgemein
-
-- Entwickelt von Facebook, wirbt mit Flexibilität und großem Ökosystem
-- JavaScript Bibliothek, in Kombination mit Next.js ein vollwertiges Framework
-- JSX: Ermöglicht das Schreiben von HTML-ähnlichem Code in JavaScript
-- Hooks: Bieten eine mächtige Möglichkeit, Zustand und Nebeneffekte in funktionalen Komponenten zu verwalten
-- Ökosystem: Hat eine große Auswahl an Drittanbieter-Bibliotheken
-
-## React - Reaktivität mit Hooks
-
-```jsx
-import React, { useState } from "react";
-
-function Counter() {
-  const [count, setCount] = useState(0);
-
-  return (
-    <div>
-      <p>Count: {count}</p>
-      <button onClick={() => setCount(count + 1)}>Increment</button>
-    </div>
-  );
-}
-```
-
-## React - Komponenten
-
-```jsx
-import React from "react";
-
-function SimpleComponent() {
-  const greeting = "Hallo, React!";
-  return (
-    <div>
-      <h1>{greeting}</h1>
-      <p>Dies ist eine einfache React-Komponente mit JSX.</p>
-    </div>
-  );
-}
-export default SimpleComponent;
-```
-
-## React - JSX
-
-```jsx
-import React, { useState } from "react";
-
-function Counter() {
-  const [count, setCount] = useState(0);
-
-  return (
-    <div>
-      <p>Count: {count}</p>
-      <button onClick={() => setCount(count + 1)}>Increment</button>
-    </div>
-  );
-}
-```
-
-## Vue - Allgemein
-
-- Wirbt mit Entwicklerfreundlichkeit durch Flexibilität
-- Template-Syntax: Verwendet eine HTML-basierte Template-Syntax
-- Reaktivität: Bietet ein einfaches, aber leistungsfähiges Reaktivitätssystem
-- Composition API: Ähnlich wie React Hooks, ermöglicht eine bessere Organisation von Logik in Komponenten
-
-## Vue - Reaktivität
-
-```html
-<script setup>
-  import { ref } from "vue";
-  const count = ref(0);
-  function increment() {
-    count.value++;
-  }
-</script>
-<template>
-  <button @click="increment">{{ count }}</button>
-</template>
-```
-
-## Vue - Komponenten: Component.vue
-
-```html
-<script setup>
-  const emit = defineEmits(["response"]);
-  emit("response", "hello from component");
-</script>
-<template>
-  <h2>Component</h2>
-</template>
-```
-
-## Vue - Komponenten: App.vue
-
-```html
-<script setup>
-  import { ref } from "vue";
-  import Comp from "./Component.vue";
-  const componentMsg = ref("No component msg yet");
-</script>
-
-<template>
-  <Comp @response="(msg) => (componentMsg = msg)" />
-  <p>{{ componentMsg }}</p>
-</template>
-```
 
 # TypeScript Grundlagen
 
@@ -1287,7 +1083,7 @@ printMessage(result);
 
 ## TypeScript Features - Klassen (2)
 
-Beispiel [`typescript-classes.ts`](https://github.com/TINF23B5-Webengineering/Lecture_Code/blob/2025/23_Typescript/typescript-example/typescript-classes.ts)
+Beispiel [`typescript-classes.ts`](https://github.com/DHBW-KA-Webengineering/Lecture_Code/blob/2025/23_Typescript/typescript-example/typescript-classes.ts)
 
 ## TypeScript Features - weitere Typfeatures (1)
 

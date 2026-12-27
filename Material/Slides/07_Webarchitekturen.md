@@ -1,5 +1,5 @@
 ---
-title: "Webengineering 1 - Webarchitekturen"
+title: "Webengineering I - Webarchitekturen"
 topic: "Webengineering_1_1_7"
 author: "Silas Schnurr"
 theme: "metropolis"
@@ -198,7 +198,7 @@ Auch nicht frei von Problemen:
 
 - **API:** Application Programming Interface
   - Schnittstelle, die den Zugriff auf eine Softwarekomponente ermöglicht
-- **RESTful**: dem REST-Stil folgend, siehe 02_HTTP_REST
+- **RESTful**: dem REST-Stil folgend, siehe 03_HTTP_REST
   - Ressourcenorientiert
   - Zustandslos
   - Einheitliche Schnittstelle für Arbeit mit Ressourcen
@@ -243,7 +243,7 @@ Auch nicht frei von Problemen:
 - Geringe Serverlast, da keine dynamische Generierung notwendig ist
 - Eignet sich besonders für Blogs, Dokumentationen, Unternehmensseiten
 
-## Server-Side Renderung (SSR)
+## Server-Side Rendering (SSR)
 
 - HTML wird für jede Anfrage auf dem Server generiert
 - Ähnlich wie klassische mehrseitige Anwendungen, aber mit moderner Technologie
@@ -252,7 +252,7 @@ Auch nicht frei von Problemen:
 
 **Ziele / Einsatzszenarien**
 
-- Bessere SEO als SPA, weil Inhalte sofort, ohne dass JavaScript ausfegührt werden muss, gerendert vorliegen
+- Bessere SEO als SPA, weil Inhalte sofort, ohne dass JavaScript ausgeführt werden muss, gerendert vorliegen
 - Schnellere Ladezeit als klassische mehrseitige Anwendungen, weil weniger Daten übertragen werden müssen
 - Gute Wahl für Content-lastige Webanwendungen, z. B. Nachrichtenseiten, Shops
 
@@ -295,7 +295,7 @@ Auch nicht frei von Problemen:
   - Push-Benachrichtigungen
   - Zugriff auf Gerätefunktionen (Kamera, GPS, ...)
 - Kostenvorteile gegenüber nativen Apps
-- Einfach Aktualisierbar
+- Einfach aktualisierbar
 
 ## Architektur PWA
 
@@ -321,7 +321,7 @@ Auch nicht frei von Problemen:
 
 ## Nachteile PWAs
 
-- Keine Vollständige Browserunterstützung
+- Keine vollständige Browserunterstützung
   - Beste Unterstützung in Chromium-basierten Browsern
   - Mittelmäßig in Safari (und dadurch alle iOS-Geräte!) und Firefox
 - Eingeschränkter Zugriff auf Gerätefunktionen
@@ -464,7 +464,7 @@ Nachteile
 
 - Große Organisationen
 - Langlebige Produkte
-- Mehrere unabhängigen Teams
+- Mehrere unabhängige Teams
 - Für kleine Projekte meist überdimensioniert.
 
 ## Zusammenhang zwischen Bundler und Deployment
@@ -511,7 +511,7 @@ Mehrere Anwendungen (Webserver-Instanzen) auf einem physischen Server?
 
 ## Virtualisierung (1)
 
-![Deployment mit virtuellem Server (Typ 1 Hypvervisor)](./media/Webserver_Hypervisor_T1.pdf){height=70%}
+![Deployment mit virtuellem Server (Typ 1 Hypervisor)](./media/Webserver_Hypervisor_T1.pdf){height=70%}
 
 ## Virtualisierung (2)
 
@@ -544,7 +544,7 @@ Mehrere Anwendungen (Webserver-Instanzen) auf einem physischen Server?
 
 - **Image**: "Vorlage" für Container
   - Basis-Image: Betriebssystem-Tools, Standard-Bibliotheken, ...
-  - - Dateien (Binaries, Konfiguration, Daten), die der Container benötigt
+  - Zusätzlich: Dateien (Binaries, Konfiguration, Daten), die der Container benötigt
 - **Container**: Instanz eines Images
   - Eigene, isolierte Umgebung
   - Kann alle Dateien des Images nutzen (Änderungen werden nicht im Image reflektiert)
@@ -552,7 +552,7 @@ Mehrere Anwendungen (Webserver-Instanzen) auf einem physischen Server?
 
 - **docker**: Software zur Verwaltung von Containern und Images, gleichnamiges Unternehmen
 
-## Vor und Nachteile von Containern
+## Vor- und Nachteile von Containern (1)
 
 ### Vorteile
 
@@ -560,7 +560,9 @@ Mehrere Anwendungen (Webserver-Instanzen) auf einem physischen Server?
 - Geringerer Overhead
 - Flexible Skalierung: einfaches Verschieben auf andere Server, schnelle Bereitstellung neuer Instanzen
 
-## Nachteile
+## Vor- und Nachteile von Containern (2)
+
+### Nachteile
 
 - Geringere Isolation
 - Kein anderes Betriebssystem möglich (außer in Kombination mit Virtualisierung, z.B. Docker unter Windows)
