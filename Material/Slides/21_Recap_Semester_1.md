@@ -265,5 +265,5 @@ export default SimpleComponent;
 ## Note Webengineering
 
 - Kombinierte Prüfung:
-  - 50 % Projekt (Details siehe [Notes/Bewertung_Projektarbeit](https://github.com/DHBW-KA-Webengineering/Lecture_Webengineering/tree/2026/Material/Notes/Bewertung_Projektarbeit.md))
+  - 50 % Projekt (Details siehe [Notes/Bewertung_Projektarbeit](https://github.com/DHBW-KA-Webengineering/Lecture_Webengineering/blob/HEAD/Material/Notes/Bewertung_Projektarbeit.md))
   - 50 % Klausur (60 min)

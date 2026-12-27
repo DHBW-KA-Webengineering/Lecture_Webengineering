@@ -45,7 +45,7 @@ section-titles: true
 
 - 2022: **HTTP/3**
   - Neues Übertragungsprotokoll: **QUIC**
-  - Bei zuvor genutztem Multiplexing über TCP ist Head-of-Line-Blocking möglicht
+  - Bei zuvor genutztem Multiplexing über TCP ist Head-of-Line-Blocking möglich
     - Bei Paketverlust müssen alle folgenden Pakete (aller gemultiplexten Streams) auf erneute Übertragung des Verlorenen warten
   - Nutzt mehrere _unabhängige_ parallele Datenströme über UDP, Head-of-Line-Blocking betrifft jeweils nur einen Stream
 
@@ -132,7 +132,7 @@ Verschiedene Methoden zum Ausdruck der _Semantik_
 | **POST**    | Ressource erstellen               | Nein           | Nein     |
 | **PUT**     | Ressource ersetzen                | Ja             | Nein     |
 | **PATCH**   | Ressource teilweise aktualisieren | Nein           | Nein     |
-| **DELETE**  | Resource löschen                  | Ja             | Nein     |
+| **DELETE**  | Ressource löschen                 | Ja             | Nein     |
 | **OPTIONS** | Liste erlaubter Methoden anfragen | Ja             | Ja       |
 
 ## HTTP Request-Body
@@ -199,7 +199,7 @@ Aufgeteilt in 5 Gruppen:
 
 ## HTTP Content Negotiation
 
-- Feature das eine _automatische_ Einigung auf ein Ausgabeformt ermöglicht
+- Feature das eine _automatische_ Einigung auf ein Ausgabeformat ermöglicht
 - Ermöglicht verschiedene _Repräsentationen_ für die gleiche _Ressource_
 - Weitere Header für Sprache (`Accept-Language`) und Kodierung `Accept-Encoding`
 - Format der Antwort über `Content-Type`, `Content-Language`, `Content-Encoding` Header angegeben
@@ -207,7 +207,7 @@ Aufgeteilt in 5 Gruppen:
 - Server-driven (Server entscheidet):
   - Client sendet gewünschtes Format im `Accept`-Header
   - Angabe mehrerer Formate: z.B. `Accept: text/html,text/plain`
-  - Server gibt die Antwort im ersten untertützten Format zurück
+  - Server gibt die Antwort im ersten unterstützten Format zurück
 
 ## HTTP Content Negotiation
 
@@ -235,7 +235,7 @@ Server->Client : 200 OK, Content-Type: application/json
 
 |               | **Nachteile**                                                         | **Vorteile**                                  |
 | ------------- | --------------------------------------------------------------------- | --------------------------------------------- |
-| Server-driven | Server kann nicht optimal entscheiden                                 | gute Unterstzützung                           |
+| Server-driven | Server kann nicht optimal entscheiden                                 | gute Unterstützung                            |
 | Agent-driven  | - kein einheitliches Format \newline - zusätzlicher Request notwendig | Client kann die optimale Entscheidung treffen |
 
 # REST Grundlagen
@@ -277,7 +277,7 @@ Mehrere Repräsentationen / Formate
 
 Zustandslosigkeit der _Interaktion_
 
-## REST - Ressources with unique Identifiers
+## REST - Resources with unique Identifiers
 
 - Jede Webanwendung stellt verschiedene Ressourcen bereit
   - z.B. Produkte, Songs, User, ...
@@ -353,7 +353,7 @@ Zustandslosigkeit der _Interaktion_
 
 - Ein modernes Remote Procedure Call (RPC) Framework, entwickelt von Google, ermöglicht effiziente Kommunikation zwischen Diensten.
 - Nutzt HTTP/2 für die Kommunikation und Protocol Buffers (Protobuf) für die Serialisierung von Daten.
-- Binäre Serialisierung für geringe Latenz und hohe Performance im vergleich zu z. B. JSON.
+- Binäre Serialisierung für geringe Latenz und hohe Performance im Vergleich zu z. B. JSON.
 - Bidirektionales Streaming.
 - Strikt typisierte APIs mittels Interface Definition Language (IDL).
 
