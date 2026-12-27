@@ -94,8 +94,37 @@ section-titles: true
 - Zeiterfassung ("Stechuhr")
 - Karteikarten-Anwendung ("Anki")
 - Weitere Vorschläge heute möglich
+- Vorlage für euer Repository: [Template_Vue](https://github.com/DHBW-KA-Webengineering/Template_Vue)
 
-\rightarrow{} siehe [Projekt Themen](https://github.com/DHBW-KA-Webengineering/Lecture_Webengineering/blob/2026/Material/Notes/Projekt_Themen.md)
+\rightarrow{} siehe [Projekt Themen](https://github.com/DHBW-KA-Webengineering/Lecture_Webengineering/blob/HEAD/Material/Notes/Projekt_Themen.md)
+
+## Projektarbeit - Zwischenabgaben
+
+- Zwei Zwischenabgaben in diesem Semester, jeweils mit Präsentation und Fachgespräch
+  - Präsentation: ca. 10 Minuten pro Gruppe
+  - Inhalte je Thema: siehe Notes/Projekt_Themen
+- **Jede Zwischenabgabe ist eine Prüfungsleistung!**
+  - Präsentation planen, sinnvoll vorbereiten und vorher proben
+  - Zeitrahmen einhalten, Demo und Technik vorab testen
+  - Gezeigte Folien in Moodle abgeben
+  - Ein fehlender Zwischenstand kann nicht nachgeholt werden
+- Die Zwischenabgaben fließen in die Projektnote ein
+
+\rightarrow{} Details siehe Notes/Bewertung_Projektarbeit
+
+## Projektarbeit - Einsatz von KI
+
+- KI-Werkzeuge dürft ihr im Projekt ohne Einschränkung nutzen
+- **Bewertet wird, was ihr erklären und begründen könnt**
+  - Fachgespräch nach jeder Präsentation: Was? Wie? Warum so?
+  - Egal, ob selbst geschrieben oder von der KI erzeugt
+  - Es funktioniert, aber ihr könnt es nicht erklären \rightarrow{} 5,0
+- Wie beim Taschenrechner: Die Grundlagen müsst ihr selbst können
+  - Wer nur delegiert, versteht messbar weniger (Shen & Tamkin, 2026)
+  - Wer nachfragt und sich Dinge erklären lässt, lernt dabei
+- In der Klausur gibt es keine KI
+
+\rightarrow{} Details siehe Notes/Bewertung_Projektarbeit
 
 ## Vorstellung Studis
 
@@ -123,7 +152,7 @@ section-titles: true
 3. HTML & CSS _(4 VE)_
 4. **Zwischenabgabe 1** & JavaScript _(5 VE)_
 5. JavaScript & TypeScript _(4 VE)_
-6. Framework (REACT?, ...) _(4 VE)_
+6. Framework: Vue _(4 VE)_
 
 - _3 Wochen Zeit für die Arbeit am Projekt_
 
@@ -135,20 +164,34 @@ section-titles: true
 
 # Einführung Webengineering
 
-## Definition
+## Definition: Wortherkunft
 
-Webengineering, das (Substantiv, Neutrum)
+**Webengineering**, das (Substantiv, Neutrum)
 
-- Kofferwort aus Web und Engineering (engl. „Ingenieurwissenschaften“).
+- Kofferwort aus _Web_ und _Engineering_ (engl. „Ingenieurwissenschaften“)
 
-Web, das (Substantiv, Neutrum)
+**Web**, das (Substantiv, Neutrum)
 
-- Kurzform für World Wide Web
-- ...
+- Kurzform für _World Wide Web_ (engl. „weltweites Netz“)
+- System verknüpfter Dokumente und Anwendungen, abrufbar über das Internet
+- Ein Dienst im Internet (wie z.B. E-Mail) \rightarrow{} nicht das Internet selbst!
 
-Ingenieurwissenschaft, die (Substantiv, feminin):
+**Ingenieurwissenschaft**, die (Substantiv, feminin)
 
--
+- Wendet wissenschaftliche Erkenntnisse systematisch an, um technische Systeme zu planen, zu bauen und zu betreiben
+
+## Definition: Webengineering
+
+> **Webengineering** ist die Anwendung systematischer und quantifizierbarer Ansätze (Konzepte, Methoden, Techniken, Werkzeuge), um qualitativ hochwertige Webanwendungen kosteneffektiv zu entwickeln, zu betreiben und zu warten.
+>
+> -- sinngemäß nach Kappel et al., _Web Engineering_ (2003)
+
+- **Systematisch**: planvoll und nachvollziehbar statt „einfach drauflos“
+- **Ganzer Lebenszyklus**: von den Anforderungen bis zu Betrieb und Wartung
+
+\rightarrow{} Genau das übt ihr in der Projektarbeit
+
+**Aber:** Was genau ist eigentlich eine „Webanwendung“?
 
 ## Webanwendungen (1)
 
@@ -196,20 +239,26 @@ Ingenieurwissenschaft, die (Substantiv, feminin):
 
 ## Was ist Git?
 
-Git ist ein _dezentrales_ Versionsverwaltungssystem und ermöglicht die einfache Nachverfolgung von Änderungen an Dateien.
-Heute ist Git der de-facto Standard in der Softwareentwicklung.
-Dezentral bedeutet dabei, dass jede Person, die an einem Projekt arbeitet, eine eigene Kopie des Projekts und aller Änderungen lokal auf ihrem Rechner hat und damit auch offline arbeiten kann.
+- _Dezentrales_ Versionsverwaltungssystem
+  - Ermöglicht die einfache Nachverfolgung von Änderungen an Dateien
+- Heute der De-facto-Standard in der Softwareentwicklung
+- **Dezentral**: Jede Person, die an einem Projekt arbeitet, hat eine eigene Kopie des Projekts und aller Änderungen lokal auf ihrem Rechner
+  - \rightarrow{} Arbeiten ist auch offline möglich
 
 ## Wozu brauche ich Git?
 
-Git ist besonders sinnvoll, wenn im Team gearbeitet wird.
-Durch die Nachverfolgbarkeit der Änderungen einzelner Personen können parallele Änderungen an einem Projekt einfach zusammengeführt werden.
-Aber auch für Einzelpersonen ist Git sinnvoll, da es eine einfache Möglichkeit bietet, Änderungen an einem Projekt nachzuvollziehen und bei Bedarf zu einem früheren Stand zurückzukehren.
+- Besonders sinnvoll, wenn im **Team** gearbeitet wird
+  - Änderungen einzelner Personen sind nachverfolgbar
+  - Parallele Änderungen an einem Projekt können einfach zusammengeführt werden
+- Auch für **Einzelpersonen** sinnvoll
+  - Änderungen an einem Projekt nachvollziehen
+  - Bei Bedarf zu einem früheren Stand zurückkehren
 
 ## Wie kann ich Git nutzen?
 
-Um alle Funktionen nutzen zu können, wird die Verwendung der Kommandozeile empfohlen.
-Allerdings gibt es auch grafische Oberflächen, Plugins für Editoren und IDEs, die wichtige Funktionen von Git einfach zugänglich bereitstellen.
+- **Kommandozeile**: empfohlen, um alle Funktionen nutzen zu können
+- **Grafische Oberflächen** sowie Plugins für Editoren und IDEs
+  - Stellen wichtige Funktionen von Git einfach zugänglich bereit
 
 ## Wichtige Begriffe
 
@@ -221,73 +270,117 @@ Allerdings gibt es auch grafische Oberflächen, Plugins für Editoren und IDEs, 
 - Pull: Herunterladen und Integrieren von Änderungen von einem Remote-Repository in ein lokales Repository
 - Branch: "Zweig" eines Projekts, erlaubt parallele Entwicklung von verschiedenen Features ohne Konflikte zu erzeugen. Alle Commits auf einem Branch sind zunächst nur auf diesem Branch, andere Branches werden davon nicht beeinflusst
 
-## Erste Schritte mit Git
+## Erste Schritte: Installation
 
-Viele Linux-Distributionen haben Git bereits vorinstalliert, ansonsten ist Git über den jeweiligen Paketmanager verfügbar.
-Unter MacOS wird Git über die XCode Command Line Tools automatisch installiert, wenn das erste Mal `git` in der Kommandozeile ausgeführt wird (für die neuste Version ist eventuell eine Installation über die Webseite besser).
-Für Windows kann Git von der [Git-Website](https://git-scm.com/downloads) heruntergeladen werden.
+- **Linux**: bei vielen Distributionen bereits vorinstalliert, ansonsten über den jeweiligen Paketmanager verfügbar
+- **macOS**: wird über die Xcode Command Line Tools automatisch installiert, wenn das erste Mal `git` in der Kommandozeile ausgeführt wird
+  - Für die neuste Version ist eventuell eine Installation über die Webseite besser
+- **Windows**: Download von der [Git-Website](https://git-scm.com/downloads)
 
-### Grundkonfiguration
+## Erste Schritte: Grundkonfiguration
 
-Bevor mit der Arbeit mit Git begonnen werden sollte, wird emfpolen, einige grundlegende Einstellungen vorzunehmen.
-Insbesondere sollten Name und E-Mail-Adresse für die Zuordnung zu einem Commit konfiguriert werden:
+- Vor der ersten Arbeit mit Git sollten einige grundlegende Einstellungen vorgenommen werden
+- Name und E-Mail-Adresse für die Zuordnung zu einem Commit:
 
 ```bash
 git config --global user.name "XXXX YYYY"
 git config --global user.email "XXXX.YYYY@ZZZZ.AA"
 ```
 
-Windows-Nutzer sollten außerdem noch die folgende Einstellung vornehmen, um Problemen mit Zeilenumbrüchen bei der Zusammenarbeit mit Nutzern anderer Betriebssysteme vorzubeugen:
+- Nur Windows: beugt Problemen mit Zeilenumbrüchen bei der Zusammenarbeit mit Nutzern anderer Betriebssysteme vor:
 
 ```bash
 git config --global core.autocrlf true
 ```
 
-### Repository anlegen
+## Erste Schritte: Repository anlegen
 
-Ein neues Repository wird mit `git init` erzeugt.
-Dabei wird ein neuer Ordner `.git` im aktuellen Ordner angelegt, der alle Informationen über das Repository enthält.
-Ansonsten ist das Repository zunächst leer.
+- `git init`: erzeugt ein neues Repository
+  - Legt im aktuellen Ordner einen neuen Ordner `.git` an, der alle Informationen über das Repository enthält
+  - Ansonsten ist das Repository zunächst leer
+- `git clone <url>`: klont ein bestehendes Remote-Repository
+  - Standardmäßig wird die gesamte Historie heruntergeladen
 
-Um ein bestehendes Remote-Repository zu klonen, wird `git clone <url>` verwendet, wobei standardmäßig die gesamte Historie heruntergeladen wird.
+## Erste Schritte: Änderungen nachverfolgen (1)
 
-### Änderungen nachverfolgen
+- `git status`: fragt den aktuellen Status des Repositories ab
+  - Welche Dateien wurden geändert, sind neu hinzugekommen oder wurden gelöscht?
+  - Welche Dateien werden aktuell nicht nachverfolgt?
+- `git add <file>`: merkt Änderungen für den Commit vor ("staged")
+  - Muss explizit geschehen!
+  - `git add -A` für alle Dateien
 
-Mit `git status` kann der aktuelle Status des Repositories abgefragt werden.
-Dabei wird angezeigt, welche Dateien geändert wurden, welche Dateien neu hinzugekommen sind und welche Dateien gelöscht wurden.
-Außerdem wird angezeigt, welche Dateien aktuell nicht nachverfolgt werden.
-Änderungen müssen explizit mit `git add <file>` (oder `git add -A` für alle Dateien) für den Commit vorgemerkt ("staged") werden.
+## Erste Schritte: Änderungen nachverfolgen (2)
 
-Mit dem Befehl `git commit` wird ein Commit erzeugt, der alle vorgemerkten Änderungen enthält.
-Ein Commit hat immer auch eine Commit-Message, die beschreiben sollte, welche Änderungen vorgenommen wurden.
-Die Message kann direkt mit `git commit -m "Message"` angegeben werden, ansonsten wird der Standard-Editor geöffnet.
+- `git commit`: erzeugt einen Commit, der alle vorgemerkten Änderungen enthält
+- Ein Commit hat immer auch eine **Commit-Message**
+  - Sollte beschreiben, welche Änderungen vorgenommen wurden
+  - Direkt angeben mit `git commit -m "Message"`
+  - Ansonsten wird der Standard-Editor geöffnet
 
-### Änderungen hochladen
+```bash
+git status
+git add index.html
+git commit -m "Startseite hinzugefügt"
+```
 
-Wenn ein Remote-Repository konfiguriert ist (automatisch beim Klonen, ansonsten mit `git remote add <name> <url>`), können Änderungen mit `git push <name> <branch>` hochgeladen werden.
-Der Standardname eines Remote-Repositories ist `origin` und kann weggelassen werden.
-Auch der Branch kann häufig weggelassen werden, da standardmäßig der aktuelle Branch und dessen konfigurierter Remote-Branch verwendet wird.
+## Erste Schritte: Änderungen hochladen
 
-### Änderungen herunterladen
+- `git push <name> <branch>`: lädt Änderungen zu einem Remote-Repository hoch
+- Voraussetzung: Ein Remote-Repository ist konfiguriert
+  - Automatisch beim Klonen, ansonsten mit `git remote add <name> <url>`
+- Der Standardname eines Remote-Repositories ist `origin` und kann weggelassen werden
+- Auch der Branch kann häufig weggelassen werden
+  - Standardmäßig wird der aktuelle Branch und dessen konfigurierter Remote-Branch verwendet
 
-Mit `git pull <name> <branch>` können Änderungen von einem Remote-Repository heruntergeladen und in das lokale Repository integriert werden.
-Auch hier können der Name und der Branch meist weggelassen werden.
+## Erste Schritte: Änderungen herunterladen
 
-Achtung: ohne weitere Konfiguration nutzt Git die Standard-Strategie `merge`, um Änderungen zusammenzuführen, wobei Merge-Commits mit zwei Eltern-Commits erzeugt werden.
-Um die Historie linear zu halten, kann stattdessen `rebase` verwendet werden, was entweder über die Konfiguration allgemein oder mit `git pull --rebase` einmalig aktiviert werden kann.
+- `git pull <name> <branch>`: lädt Änderungen von einem Remote-Repository herunter und integriert sie in das lokale Repository
+  - Name und Branch können auch hier meist weggelassen werden
+- **Achtung**: Ohne weitere Konfiguration nutzt Git die Standard-Strategie `merge`
+  - Dabei werden Merge-Commits mit zwei Eltern-Commits erzeugt
+- Für eine lineare Historie kann stattdessen `rebase` verwendet werden
+  - Allgemein über die Konfiguration oder einmalig mit `git pull --rebase`
 
 ## Weitere Informationen
 
 - [Git-Website](https://git-scm.com/)
-- [Git-Book](https://git-scm.com/book/en/v2): konstenloses E-Book mit ausführlichen Anleitungen und Hintergrundinformationen
-- [Attlasian Git-Tutorial](https://www.atlassian.com/git/tutorials): gute Tutorials zu verschiedenen Themen rund um Git, empfehlenswert auch die Tutorials zu Git-Branching und Git-Workflows: https://www.atlassian.com/git/tutorials/comparing-workflows
+- [Git-Book](https://git-scm.com/book/en/v2): kostenloses E-Book mit ausführlichen Anleitungen und Hintergrundinformationen
+- [Atlassian Git-Tutorial](https://www.atlassian.com/git/tutorials): gute Tutorials zu verschiedenen Themen rund um Git
+  - Empfehlenswert auch die Tutorials zu [Git-Branching und Git-Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
+
+## Git vs. GitHub
+
+|                  | **Git**                            | **GitHub**                               |
+| ---------------- | ---------------------------------- | ---------------------------------------- |
+| **Was?**         | Werkzeug zur Versionsverwaltung    | Online-Plattform für Git-Repositories    |
+| **Wo?**          | Lokal auf dem eigenen Rechner      | Im Internet (Remote-Repository)          |
+| **Wozu?**        | Änderungen nachverfolgen, Branches | Zusammenarbeit, Issues, Actions, Pages   |
+| **Account?**     | Nicht nötig                        | Nötig, um etwas hochzuladen              |
+| **Alternativen** | Mercurial, Subversion              | GitLab, Bitbucket, Codeberg              |
+
+\rightarrow{} Git funktioniert ohne GitHub, GitHub aber nicht ohne Git
 
 ## Exkurs: GitHub
 
-GitHub erlaubt die kostenlose Verwaltung von Remote-Repositories und bietet darüber hinaus viele Funktionen zur Zusammenarbeit.
-Außerdem gibt es unter [GitHub Edducation](https://education.github.com/) für Studierende die Möglichkeit auf viele weitere normalerweise kostenpflichtige Funktionen zuzugreifen.
+- Kostenlose Verwaltung von Remote-Repositories und viele Funktionen zur Zusammenarbeit
+- [GitHub Education](https://education.github.com/): Zugriff auf viele normalerweise kostenpflichtige Funktionen für Studierende
+- In dieser Vorlesung:
+  - Alle Vorlesungsmaterialien werden auf GitHub bereitgestellt
+  - Zugriff ist auch ohne Account möglich, mit Account können Updates leichter nachverfolgt werden (Repository beobachten oder mit Stern markieren)
+  - Issues und Discussions, um Fragen zu stellen oder Fehler zu korrigieren
+  - Projektarbeiten können direkt über GitHub abgegeben werden
+- Trotzdem ist ein Account **keine Pflicht**!
 
-Im Rahmen dieser Vorlesung werden alle Vorlesungsmaterialien auf GitHub bereitgestellt.
-Zugriff ist auch ohne Account möglich, mit Account können Updates leichter nachverfolgt werden (Repository beobachten oder mit Stern markieren).
-Außerdem können Issues und Discussions genutzt werden, um Fragen zu stellen oder Fehler zu korrigeren und ihr könnt eure Projektarbeiten direkt über GitHub abgeben.
-Trotzdem ist ein Account keine Pflicht!
+## GitHub Education und Copilot beantragen
+
+Studierende erhalten über GitHub Education kostenlos **GitHub Copilot** (Plan "Copilot Student"):
+
+1. GitHub-Account anlegen
+2. Unter [github.com/settings/education/benefits](https://github.com/settings/education/benefits) die Verifizierung beantragen (Nachweis: DHBW-E-Mail-Adresse oder Immatrikulationsbescheinigung)
+3. Nach der Bestätigung dort "Copilot Student" aktivieren
+4. In VS Code mit dem GitHub-Account anmelden
+
+- **Heute beantragen**: Die Freischaltung kann mehrere Tage dauern
+- Erscheinen nur kostenpflichtige Optionen: nichts kaufen, sondern abwarten
+- Freiwillig: Ihr entscheidet selbst, ob und welches KI-Werkzeug ihr nutzt
