@@ -1,9 +1,8 @@
 ---
 title: Notes XXXX
-date: 2024-01-08
+date: YYYY-MM-DD
 lang: de-DE
-author: "Lukas Panni"
+author: "XXXX"
 ...
 
 ## These are lecture notes
-
